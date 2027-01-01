@@ -1,0 +1,51 @@
+name: Build and publish V2 design alpha
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'hardware/enclosure/v0.2.0/**'
+      - '.github/workflows/release-v2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arcade-grip-v2-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Check out approved main commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install geometry dependency
+        run: python -m pip install numpy==2.0.2
+      - name: Generate and validate eleven parts
+        working-directory: hardware/enclosure/v0.2.0
+        run: |
+          python source/build_v2.py
+          python source/check_assembly.py
+          python source/package_release.py
+      - name: Publish new immutable design-alpha release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v0.2.0-design-alpha >/dev/null 2>&1; then
+            echo "Release already exists; leaving its published files unchanged."
+            exit 0
+          fi
+          gh release create v0.2.0-design-alpha dist/*.zip \
+            --target "$GITHUB_SHA" --prerelease \
+            --title "V2 – modular arcade grip design alpha" \
+            --notes "Eleven separate, digitally validated STL meshes plus reference drawings, specification and source. Generated from the tagged design with NumPy 2.0.2. The ZIP files include the generated mesh checksums. Untested inert form study: no functional controls, USB-C connection, secure assembly or phone retention. Do not mount a real phone. Previous v0.1 files remain unchanged. The five smaller ZIPs are alternatives to the complete package."
