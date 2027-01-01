@@ -2,6 +2,17 @@
 
 Newest first. Old versions stay up, mistakes and all.
 
+## v0.2.0-design-alpha, 1 January 2027: eleven separate parts
+
+- Separate cradle, chassis, grip and inlays, orange nose, cosmetic input cap, dummy USB-C dock and connector envelope, phone and PCB size gauges.
+- Wider nominal 79 mm camera opening, with a conservative assumed bump on the dummy phone.
+- Editable design, an actual-mesh exploded view and digital topology and sampled assembly-check records.
+- Reproducible STL build and release packaging.
+
+**What it can't do:** the input cap is fixed, the connector is a dummy, there is no secure retention, and we haven't printed or tested the design. This mechanical alpha does not clear the keyboard experiment or demonstrate flat-phone aiming.
+
+[Review V2](hardware/enclosure/v0.2.0/README.md).
+
 ## v0.1.0, 1 January 2027: the first shape
 
 - The first 3D design: a full-size grip in one piece, and a dummy iPhone 17 Pro Max to try the fit.

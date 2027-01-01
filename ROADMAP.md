@@ -11,6 +11,10 @@ We have to clear each level before we start the next. We'll write up the ones we
 | 5. Put it all together | v0.5 | A grip that holds a phone, with a working trigger | It holds a dummy phone safely first. The cameras can see out, it's comfortable and it works with the games |
 | Boss level | v1.0 | One you could build yourself | The instructions work for someone who isn't us, with the test results and a licence and safety check to go with them |
 
+## Mechanical design in parallel
+
+The [V2 design alpha](hardware/enclosure/v0.2.0/README.md) is a modular form-and-fit study. It does not clear level 2: the stock USB keyboard test and flat-phone aiming checks are still next.
+
 ## Things we haven't worked out
 
 - **Aiming.** Does it work well enough with the phone lying flat?

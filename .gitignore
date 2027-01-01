@@ -7,3 +7,8 @@ generated/
 *.kicad_pcb-bak
 hardware/enclosure/v0.1.0/Arcade_Grip_Concept_v0.1.stl
 hardware/enclosure/v0.1.0/iPhone_17_Pro_Max_Fit_Gauge.stl
+
+hardware/enclosure/v0.2.0/stl/
+dist/
+render_stl
+*.ppm

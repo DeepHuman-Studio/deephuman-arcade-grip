@@ -1,0 +1,11 @@
+01 stl/01_lower_chassis_v0.2.stl 46 69 72 0 0 0
+02 stl/02_phone_cradle_v0.2.stl 54 83 85 0 0 40
+03 stl/03_grip_core_v0.2.stl 42 59 61 -8 0 -29
+04 stl/04_grip_inlay_left_v0.2.stl 30 34 36 -30 -35 -48
+05 stl/05_grip_inlay_right_v0.2.stl 30 34 36 -27 39 -24
+06 stl/06_orange_nose_v0.2.stl 236 108 27 39 0 0
+07 stl/07_arcade_input_cap_v0.2.stl 241 116 31 34 -24 -36
+08 stl/08_usb_dock_insert_v0.2.stl 54 59 63 -45 -1 38
+09 stl/09_usb_plug_envelope_v0.2.stl 134 147 151 -67 -5 56
+10 stl/10_phone_fit_gauge_v0.2.stl 69 74 81 0 0 82
+11 stl/11_electronics_envelope_v0.2.stl 47 128 95 -8 -75 -12

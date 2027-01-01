@@ -1,0 +1,7 @@
+{
+  "method": "analytic SDF sample grid, bounding-box intersecting pairs only; 0.35 mm pitch, both field values below -0.10 mm",
+  "pairs_sampled": 15,
+  "all_part_pairs": 55,
+  "overlaps": [],
+  "limitations": "Does not check exact triangle mesh intersections, print tolerances, assembly path or structural strength."
+}

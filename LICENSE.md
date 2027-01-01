@@ -6,7 +6,7 @@ Copyright © 2027 DeepHuman Studio, except where otherwise indicated.
 
 | Material | Licence |
 |---|---|
-| Original enclosure v0.1 STL files and associated procedural geometry source in hardware/enclosure/v0.1.0 | Creative Commons Attribution 4.0 International (CC BY 4.0) |
+| Original enclosure v0.1 and v0.2 STL files and associated procedural geometry source in hardware/enclosure/v0.1.0 and hardware/enclosure/v0.2.0 | Creative Commons Attribution 4.0 International (CC BY 4.0) |
 | Original PCB design source in hardware/pcb and future original electronic manufacturing design files | CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0) |
 | Original firmware code in firmware | MIT |
 | Original project documentation, specifications and concept artwork included here | CC BY 4.0 |

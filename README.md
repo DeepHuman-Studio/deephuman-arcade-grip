@@ -8,7 +8,15 @@ The Arcade Grip is a grip for the iPhone you play our light gun games with. The 
 
 *Concept picture. This is where we'd like to end up. The design is still changing.*
 
-And this is where we actually are:
+## V2: the next shape
+
+![V2 assembled form, rendered from the actual STL meshes](hardware/enclosure/v0.2.0/views/DeepHuman_Arcade_Grip_v2_Assembled.png)
+
+*V2 design alpha, straight from the meshes. It still has no working trigger or phone retention.*
+
+We've split the design into eleven parts, widened the camera opening to a nominal 79 mm, added a dummy camera bump, a removable connector insert and a space gauge for future electronics. The digital checks passed, but nothing has been physically printed or tested. [See the exploded view, source and files](hardware/enclosure/v0.2.0/README.md).
+
+And this is where we started:
 
 ![Version 0.1 from two sides: a plain orange handle with a flat tray for the phone on top and a square opening for its cameras](docs/images/v0.1.webp)
 
@@ -18,7 +26,7 @@ And this is where we actually are:
 
 | I want to… | Go to |
 |---|---|
-| Get the 3D files | [Version 0.1](hardware/enclosure/v0.1.0/README.md) |
+| Get the 3D files | [V2 design alpha](hardware/enclosure/v0.2.0/README.md) · [Version 0.1](hardware/enclosure/v0.1.0/README.md) |
 | Read the story so far, wrong turns included | [The timeline](https://deephuman.studio/fun-projects/arcade-grip#timeline) |
 | See what we're trying next | [The roadmap](ROADMAP.md) |
 | Tell you what you got wrong | [Open an issue](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues), we'd love it |
@@ -48,7 +56,9 @@ It costs nothing, and it answers the big question: can you aim with the phone ly
 ## What's in the box
 
 ```text
-hardware/enclosure/v0.1.0/   the 3D files, and the code that makes the shape
+hardware/enclosure/v0.1.0/   the first shape and its source
+hardware/enclosure/v0.2.0/   the eleven-part mechanical design alpha
+docs/spec-v0.2.md            V2 sizes, assembly study and limitations
 docs/spec-v0.1.md            sizes, ideas and open questions
 docs/test-plan.md            what we've checked, and what we haven't
 docs/electronics.md          what the trigger electronics will need to do
