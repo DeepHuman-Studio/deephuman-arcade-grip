@@ -1,0 +1,34 @@
+{
+  "Arcade_Grip_Concept_v0.1.stl": {
+    "vertices": 209920,
+    "triangles": 419844,
+    "bounds_mm": [
+      198.0,
+      92.0,
+      132.69
+    ],
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "degenerate_triangles": 0,
+    "enclosed_volume_cm3": 484.18,
+    "watertight": true
+  },
+  "iPhone_17_Pro_Max_Fit_Gauge.stl": {
+    "vertices": 86288,
+    "triangles": 172572,
+    "bounds_mm": [
+      163.4,
+      78.0,
+      8.75
+    ],
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "degenerate_triangles": 0,
+    "enclosed_volume_cm3": 110.51,
+    "watertight": true
+  }
+}
