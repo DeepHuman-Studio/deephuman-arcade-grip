@@ -16,13 +16,15 @@ And this is where we actually are:
 
 Version 2 comes in eleven parts. There's a tray for the phone, a handle with room inside for electronics, a wider hole for the cameras and an orange nose. [See it pulled apart](hardware/enclosure/v0.2.0/README.md).
 
+**New: [V2.1 – iPhone 17 family](hardware/enclosure/v0.2.1/README.md)** has a common chassis and three size-specific trays for the iPhone 17, 17 Pro and 17 Pro Max. The phone-reference meshes are not distributed. [See the V2.1 release](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/releases/tag/v0.2.1-design-alpha).
+
 It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier the same day.
 
 ## Player 1, start here
 
 | I want to… | Go to |
 |---|---|
-| Get the 3D files | [Version 2](hardware/enclosure/v0.2.0/README.md), or [version 0.1](hardware/enclosure/v0.1.0/README.md) if you like the lump |
+| Get the 3D files | [Version 2.1](hardware/enclosure/v0.2.1/README.md), [Version 2](hardware/enclosure/v0.2.0/README.md), or [version 0.1](hardware/enclosure/v0.1.0/README.md) if you like the lump |
 | Read the story so far, wrong turns included | [The timeline](https://deephuman.studio/fun-projects/arcade-grip#timeline) |
 | See what we're trying next | [The roadmap](ROADMAP.md) |
 | Tell you what you got wrong | [Open an issue](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues), we'd love it |
@@ -47,7 +49,7 @@ Found something else? [Add it to the list](https://github.com/DeepHuman-Studio/d
 
 ## A thank you to Satyr
 
-For the next enclosure revision, we're using [Satyr's brilliant iPhone 17 lineup models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables as dimensional references for the iPhone 17, 17 Pro and 17 Pro Max.
+For V2.1, we're using [Satyr's brilliant iPhone 17 lineup models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables as dimensional references for the iPhone 17, 17 Pro and 17 Pro Max.
 
 Thank you, [Satyr](https://www.printables.com/@Satyr), for creating and sharing these amazing models. They've saved us a huge amount of work.
 
@@ -62,6 +64,7 @@ It costs nothing, and it gives us the answer: can you aim with the phone lying f
 ## What's in the box
 
 ```text
+hardware/enclosure/v0.2.1/   version 2.1, three interchangeable phone cradles
 hardware/enclosure/v0.2.0/   version 2, in eleven parts
 hardware/enclosure/v0.1.0/   version 0.1, the first shape
 docs/spec-v0.2.md            version 2 in detail
@@ -76,7 +79,7 @@ LICENSE.md                   what you can do with all this
 
 ## Is it really free?
 
-Yes. Both versions are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Print them, change them, share them or sell what you make, as long as you credit DeepHuman Studio, link to the licence and say what you changed. They come as they are, with no promises. [LICENSE.md](LICENSE.md) says which licence covers what.
+Yes. Our original enclosure versions are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Print them, change them, share them or sell what you make, as long as you credit DeepHuman Studio, link to the licence and say what you changed. They come as they are, with no promises. [LICENSE.md](LICENSE.md) says which licence covers what.
 
 Only the grip is open source. Our games, our name and logo, and the technology that turns an iPhone into a light gun are not. If you'd like to use that technology, [you can license it](https://deephuman.studio/phone-gun).
 

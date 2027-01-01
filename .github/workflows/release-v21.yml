@@ -1,0 +1,54 @@
+name: Build and publish V2.1 iPhone 17 design alpha
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'hardware/enclosure/v0.2.1/**'
+      - '.github/workflows/release-v21.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arcade-grip-v21-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Check out approved main commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install geometry and image dependencies
+        run: python -m pip install -r hardware/enclosure/v0.2.1/requirements.txt
+      - name: Generate and validate all twelve original enclosure meshes
+        working-directory: hardware/enclosure/v0.2.1
+        run: |
+          python source/build_v21.py
+          python source/build_v2_base.py --out v2-base --part 03 04 05 06 07 08 09 11
+          python source/check_public_assembly.py
+          c++ -O3 -std=c++17 source/render_stl.cpp -o /tmp/render_arcade_v21
+          python source/render_public.py --renderer /tmp/render_arcade_v21
+          python source/package_release.py --dist ../../../dist --license ../../../LICENSES/CC-BY-4.0.txt
+      - name: Publish new immutable design-alpha release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v0.2.1-design-alpha >/dev/null 2>&1; then
+            echo "Release already exists; leaving its published files unchanged."
+            exit 0
+          fi
+          gh release create v0.2.1-design-alpha dist/*.zip \
+            --target "$GITHUB_SHA" --prerelease \
+            --title "V2.1 – iPhone 17 family design alpha" \
+            --notes "One revised common chassis, three device-specific cradles (17, 17 Pro, 17 Pro Max), eight reused V2 parts, source and validation. Github-generated, original enclosure geometry only; separately licensed iPhone reference meshes are not bundled. Special thanks to Satyr for the iPhone 17 lineup reference models: https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files (CC BY-NC 4.0). Untested inert form-and-fit study; no verified phone retention, operational controls, USB-C functionality or optical performance. Do not mount a real phone. Previous releases remain unchanged. The smaller archives are alternatives to the complete package."
