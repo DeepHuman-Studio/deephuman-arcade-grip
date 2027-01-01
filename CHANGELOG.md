@@ -12,6 +12,8 @@ Newest first. Old versions stay up, mistakes and all.
 
 **What it can't do:** the same as version 2. The trigger doesn't move, the plug is a dummy, and nothing holds the phone in or locks the parts together. We haven't printed or tested it.
 
+**Problem we found after making it:** the bigger camera opening cut through the front of the finger loop, so it's only attached at the back.
+
 [Get the files](hardware/enclosure/v0.2.1/README.md)
 
 ## Version 2 (v0.2.0-design-alpha), 1 January 2027: eleven parts

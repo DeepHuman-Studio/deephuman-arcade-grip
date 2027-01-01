@@ -45,9 +45,10 @@ This version doesn't come with one. [Satyr's iPhone 17 models](https://www.print
 - We haven't printed or tested it.
 - Nothing keeps the phone in.
 - Nothing locks the parts together. They have tabs that line them up, and that's all.
+- The bigger camera opening cut through the front of the finger loop. It's only attached at the back now, so it could snap easily. Version 2's loop was whole.
 - The trigger doesn't move, and there are no electronics.
 - We haven't checked the sizes against real iPhones.
-- We don't know if the cameras can see enough through the openings.
+- We don't know if the cameras can see enough through the openings. On the iPhone 17 and 17 Pro, the body may hide a little at the back of the view. The Pro Max has more room.
 - We don't know if you can reach the phone's side buttons.
 - The gaps between the parts are a guess. They may be too tight or too loose on your printer.
 

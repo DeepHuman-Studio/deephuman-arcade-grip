@@ -38,6 +38,7 @@ It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier th
 - We haven't printed or tested it. A computer has checked the files, and that's all.
 - Nothing keeps the phone in, and nothing locks the parts together.
 - The trigger is a solid piece that doesn't move. The USB-C plug is a dummy, and there are no electronics.
+- The bigger camera opening cut through the front of the finger loop, so it's only attached at the back.
 - The phone sizes come from 3D models, not from real iPhones we've measured.
 - We don't know if the cameras can see enough through their openings, or if you can reach the phone's side buttons.
 - The gaps between the parts are a guess. Yours may come out tight or loose.
