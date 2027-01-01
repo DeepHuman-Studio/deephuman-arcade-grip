@@ -8,25 +8,21 @@ The Arcade Grip is a grip for the iPhone you play our light gun games with. The 
 
 *Concept picture. This is where we'd like to end up. The design is still changing.*
 
-## V2: the next shape
+And this is where we actually are:
 
-![V2 assembled form, rendered from the actual STL meshes](hardware/enclosure/v0.2.0/views/DeepHuman_Arcade_Grip_v2_Assembled.png)
+![Version 2 put together, drawn from its 3D files: a dark teal body with a grey dummy phone on top, an orange nose and an orange trigger](hardware/enclosure/v0.2.0/views/DeepHuman_Arcade_Grip_v2_Assembled.png)
 
-*V2 design alpha, straight from the meshes. It still has no working trigger or phone retention.*
+*Version 2, straight from the 3D files, with a dummy phone on top. The trigger doesn't move and nothing holds the phone in. The colours are for show, so print yours brighter.*
 
-We've split the design into eleven parts, widened the camera opening to a nominal 79 mm, added a dummy camera bump, a removable connector insert and a space gauge for future electronics. The digital checks passed, but nothing has been physically printed or tested. [See the exploded view, source and files](hardware/enclosure/v0.2.0/README.md).
+Version 2 comes in eleven parts. There's a tray for the phone, a handle with room inside for electronics, a wider hole for the cameras and an orange nose. [See it pulled apart](hardware/enclosure/v0.2.0/README.md).
 
-And this is where we started:
-
-![Version 0.1 from two sides: a plain orange handle with a flat tray for the phone on top and a square opening for its cameras](docs/images/v0.1.webp)
-
-*Version 0.1, straight from the 3D file. No screws, no trigger that moves and nothing to keep the phone in.*
+It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier the same day.
 
 ## Player 1, start here
 
 | I want to… | Go to |
 |---|---|
-| Get the 3D files | [V2 design alpha](hardware/enclosure/v0.2.0/README.md) · [Version 0.1](hardware/enclosure/v0.1.0/README.md) |
+| Get the 3D files | [Version 2](hardware/enclosure/v0.2.0/README.md), or [version 0.1](hardware/enclosure/v0.1.0/README.md) if you like the lump |
 | Read the story so far, wrong turns included | [The timeline](https://deephuman.studio/fun-projects/arcade-grip#timeline) |
 | See what we're trying next | [The roadmap](ROADMAP.md) |
 | Tell you what you got wrong | [Open an issue](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues), we'd love it |
@@ -37,29 +33,31 @@ And this is where we started:
 - **Print it in a bright colour.** It's shaped like a gun, and it should look like a toy from across the room.
 - **Keep it at home.** Don't carry it in public, where somebody could take it for a real one.
 
-## What we know is wrong with version 0.1
+## What we know is wrong with version 2
 
-- We haven't printed or tested it.
-- Nothing keeps the phone in.
-- The camera opening is 66 mm wide. That may be too narrow for the bump around the iPhone 17 Pro Max's cameras, and then the phone wouldn't lie flat.
-- The dummy phone has no camera bump, so it can fit when a real phone doesn't.
-- The trigger is a solid lump. It doesn't move, and there are no electronics yet.
+- We haven't printed or tested it. A computer has checked the files, and that's all.
+- Nothing keeps the phone in, and nothing locks the parts together.
+- The trigger is a solid piece that doesn't move. The USB-C plug is a dummy, and there are no electronics.
+- We made the camera opening wider, 79 mm instead of 66 mm, and gave the dummy phone a camera bump. We guessed the size of that bump. Nobody has measured a real one for us yet.
+- The gaps between the parts are a guess too. Yours may come out tight or loose.
+
+[Version 0.1 has its own list](hardware/enclosure/v0.1.0/README.md#what-we-know-is-wrong-with-it).
 
 Found something else? [Add it to the list](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
 
 ## Next level: plug in a keyboard
 
-Before we print anything, we'll plug an ordinary USB-C keyboard into an iPhone, hold the phone flat and fire with the space bar. It'll look daft.
+We have a new shape, but the big question hasn't changed. Before we print anything, we'll plug an ordinary USB-C keyboard into an iPhone, hold the phone flat and fire with the space bar. It'll look daft.
 
-It costs nothing, and it answers the big question: can you aim with the phone lying flat? If you can't, there's no grip. The [roadmap](ROADMAP.md) has the levels after that.
+It costs nothing, and it gives us the answer: can you aim with the phone lying flat? If you can't, there's no grip. The [roadmap](ROADMAP.md) has the levels after that.
 
 ## What's in the box
 
 ```text
-hardware/enclosure/v0.1.0/   the first shape and its source
-hardware/enclosure/v0.2.0/   the eleven-part mechanical design alpha
-docs/spec-v0.2.md            V2 sizes, assembly study and limitations
-docs/spec-v0.1.md            sizes, ideas and open questions
+hardware/enclosure/v0.2.0/   version 2, in eleven parts
+hardware/enclosure/v0.1.0/   version 0.1, the first shape
+docs/spec-v0.2.md            version 2 in detail
+docs/spec-v0.1.md            version 0.1 in detail
 docs/test-plan.md            what we've checked, and what we haven't
 docs/electronics.md          what the trigger electronics will need to do
 ROADMAP.md                   the levels, from first shape to boss fight
@@ -70,7 +68,7 @@ LICENSE.md                   what you can do with all this
 
 ## Is it really free?
 
-Yes. Version 0.1 is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Print it, change it, share it or sell what you make, as long as you credit DeepHuman Studio, link to the licence and say what you changed. It comes as it is, with no promises. [LICENSE.md](LICENSE.md) says which licence covers what.
+Yes. Both versions are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Print them, change them, share them or sell what you make, as long as you credit DeepHuman Studio, link to the licence and say what you changed. They come as they are, with no promises. [LICENSE.md](LICENSE.md) says which licence covers what.
 
 Only the grip is open source. Our games, our name and logo, and the technology that turns an iPhone into a light gun are not. If you'd like to use that technology, [you can license it](https://deephuman.studio/phone-gun).
 
