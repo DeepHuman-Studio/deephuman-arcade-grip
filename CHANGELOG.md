@@ -2,12 +2,15 @@
 
 Newest first. Old versions stay up, mistakes and all.
 
-## Version 2.1 (v0.2.1-design-alpha), 1 January 2027: three iPhone 17 sizes
+## Version 2.1 (v0.2.1-design-alpha), 1 January 2027: three iPhone sizes
 
-- One common revised lower chassis and dedicated iPhone 17, 17 Pro and 17 Pro Max cradles, with camera openings and side-control reliefs.
-- Eight V2 parts reused. Digital geometry checks passed for all four new meshes; the local device-surface sample found no penetrations beyond 0.1 mm.
-- Thanks to [Satyr](https://www.printables.com/@Satyr) for the [iPhone 17 lineup reference models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files). The separately licensed models and renders containing them are not bundled.
-- Still non-operational and physically untested: phone retention, optical performance, USB-C and button function remain unverified. Use a dummy for fit trials.
+- There's a phone tray each for the iPhone 17, 17 Pro and 17 Pro Max, with its own camera opening.
+- The body is new, with a longer opening underneath so it suits all three. The other eight parts are the same as version 2's.
+- The trays have dips at the sides for the phone's buttons.
+- The phone sizes come from [Satyr's iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files), not a guess. Thank you, [Satyr](https://www.printables.com/@Satyr). The models aren't in our downloads.
+- The dummy phone from version 2 isn't included.
+
+**What it can't do:** the same as version 2. The trigger doesn't move, the plug is a dummy, and nothing holds the phone in or locks the parts together. We haven't printed or tested it.
 
 [Get the files](hardware/enclosure/v0.2.1/README.md)
 
