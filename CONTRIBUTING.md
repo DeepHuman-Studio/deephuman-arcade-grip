@@ -1,12 +1,23 @@
-# Contributing
+# Joining in
 
-Thank you for helping DeepHuman Arcade Grip. This is an open-hardware game accessory experiment; it is not a production product.
+We're new at hardware, so there's a good chance you know something we don't. Please tell us.
 
-1. Open a GitHub issue with a specific observation, question or proposed change.
-2. Describe the version, device model, software version, test environment, intended behavior and observed result. Use dummy devices for initial form studies.
-3. Keep the existing published releases immutable; use a new version for changes.
-4. Include source files and reproducible test evidence in pull requests. Clearly label concept visuals, assumptions, and untested designs.
-5. Keep changes scoped to the arcade accessory. Do not submit proprietary DeepHuman game code, assets, tracking implementation, or credentials.
-6. Contributions are licensed under the terms applicable to their directory (see LICENSE.md). Only submit material you have the right to share.
+## Good ways to help
 
-We welcome accessible controls, device-fit reports, print feedback, reliable wired input experiments and ergonomics improvements. Please keep discussion respectful. Do not include private device identifiers or personal information in public reports.
+- Print version 0.1 and tell us how it went, especially if it went badly.
+- Measure your phone's camera bump and tell us if it would fit the 66 mm opening.
+- Tell us how you'd hold the phone in, or get a trigger to behave.
+- Tell us what would make it easier to hold or press, including for people who find most controllers hard to use.
+
+[Open an issue](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues) for any of these. Say which version you used, which phone and iOS version if that matters, what you expected and what happened. Photos are great. Leave out anything personal, such as serial numbers.
+
+## House rules
+
+1. **Use the dummy phone, not a real one,** until we have a version that holds the phone in.
+2. **Print in a bright colour, and keep it at home.**
+3. **Don't change a version that's already out.** Improvements go in a new version, next to the old one.
+4. **Say what you've tested and what you haven't.** "I haven't tried this" is a perfectly good thing to write.
+5. **Include the source files** with a pull request, and any test results.
+6. **Stick to the grip.** Please don't send code, art or anything else from our games or our phone gun technology. They aren't open source.
+7. **Only send work you're allowed to share.** It goes out under the licence for that part of the project. [LICENSE.md](LICENSE.md) has the list.
+8. **Be kind.** Everyone here is having a go.
