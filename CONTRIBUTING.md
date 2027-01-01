@@ -4,8 +4,8 @@ We're new at hardware, so there's a good chance you know something we don't. Ple
 
 ## Good ways to help
 
-- Print version 0.1 and tell us how it went, especially if it went badly.
-- Measure your phone's camera bump and tell us if it would fit the 66 mm opening.
+- Print [version 2](hardware/enclosure/v0.2.0/README.md), or just one part of it, and tell us how it went, especially if it went badly.
+- Measure the camera bump on an iPhone 17 Pro Max. We guessed it at 75.2 × 37.6 mm, sticking out 4.7 mm.
 - Tell us how you'd hold the phone in, or get a trigger to behave.
 - Tell us what would make it easier to hold or press, including for people who find most controllers hard to use.
 

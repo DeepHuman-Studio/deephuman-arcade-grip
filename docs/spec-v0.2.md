@@ -1,4 +1,7 @@
-# DeepHuman Arcade Grip — V2 modular prototype
+# Version 2: the spec
+
+This is the detailed one. For the short version, read [the version 2 page](../hardware/enclosure/v0.2.0/README.md).
+
 **Revision:** v0.2.0 design alpha · 1 January 2027  
 **Project:** [DeepHuman Arcade Grip](https://github.com/DeepHuman-Studio/deephuman-arcade-grip)  
 **Status:** Digital form/fit study; unprinted and untested. Not a functioning controller.
@@ -72,7 +75,7 @@ All interfaces are provisional. This is an inspection sequence, not a proven ass
 
 ## 6. Digital checks completed
 
-Each of the eleven exported binary STL meshes is a single connected, watertight component with no reported boundary/nonmanifold edges, inconsistent face winding or degenerate triangles at the actual quantized STL vertex precision. See stl/mesh_validation.json. The analytic assembled-design overlap test samples intersecting bounding boxes at 0.35 mm pitch, with both signed distances below -0.10 mm as the interference criterion. It found no overlaps above that threshold; see stl/assembly_check.json.
+Each of the eleven exported binary STL meshes is a single connected, watertight component with no reported boundary/nonmanifold edges, inconsistent face winding or degenerate triangles at the actual quantized STL vertex precision. See [mesh_validation.json](../hardware/enclosure/v0.2.0/reference/mesh_validation.json). The analytic assembled-design overlap test samples intersecting bounding boxes at 0.35 mm pitch, with both signed distances below -0.10 mm as the interference criterion. It found no overlaps above that threshold; see [assembly_check.json](../hardware/enclosure/v0.2.0/reference/assembly_check.json).
 
 These checks do **not** prove exact triangle separation, assembly motion clearance, physical fit, printability, secure retention, usability or electronics safety. The 0.30 mm seams and 0.40 mm nominal clearance have not been calibrated to a printer. Mesh tessellation is approximately 0.38–0.86 mm according to the part. Use SHA256SUMS.txt to verify archive files.
 
@@ -91,4 +94,4 @@ Keep phone-only games working without the accessory. No hardware sale, availabil
 
 ## 8. Reproducibility
 
-The editable Python procedural geometry, analytic assembly checker and STL renderer are in source/. The original concept is a visual reference; the code is the design source. The V2 files constitute a new design alpha, not a replacement of the published v0.1 files. Review before publishing on the open-source project site or GitHub.
+The editable Python procedural geometry, analytic assembly checker and STL renderer are in [source](../hardware/enclosure/v0.2.0/source/README.md). The original concept is a visual reference; the code is the design source. The V2 files constitute a new design alpha, not a replacement of the published v0.1 files.

@@ -1,5 +1,7 @@
 # Version 0.1
 
+**There's a newer one.** [Version 2](../v0.2.0/README.md) comes in eleven parts and has a wider camera opening.
+
 Released 1 January 2027. A full-size shape to hold and look at. It hasn't been printed or tested.
 
 ![Version 0.1 from two sides, straight from the 3D file](../../../docs/images/v0.1.webp)
