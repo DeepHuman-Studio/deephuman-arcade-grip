@@ -45,6 +45,14 @@ It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier th
 
 Found something else? [Add it to the list](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
 
+## A thank you to Satyr
+
+For the next enclosure revision, we're using [Satyr's brilliant iPhone 17 lineup models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables as dimensional references for the iPhone 17, 17 Pro and 17 Pro Max.
+
+Thank you, [Satyr](https://www.printables.com/@Satyr), for creating and sharing these amazing models. They've saved us a huge amount of work.
+
+The models are used only to study the dimensions and clearances of the grip. We rotated and positioned private copies in our CAD assembly; the finished accessory is intended to hold a real iPhone, not a 3D-printed phone. The reference models are not bundled with our open-hardware files and remain under Satyr's separate [CC BY-NC 4.0 licence](https://creativecommons.org/licenses/by-nc/4.0/). The current design is still an untested form-and-fit study, so use a dummy for prototype testing.
+
 ## Next level: plug in a keyboard
 
 We have a new shape, but the big question hasn't changed. Before we print anything, we'll plug an ordinary USB-C keyboard into an iPhone, hold the phone flat and fire with the space bar. It'll look daft.
