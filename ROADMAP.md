@@ -1,22 +1,23 @@
-# Development roadmap
+# The levels
 
-Work in public. Record experiments, including failures; do not announce a release until its acceptance checks are met.
+We have to clear each level before we start the next. We'll write up the ones we fail too. There are no dates, because we don't know how long any of this takes.
 
-| Version | Focus | Acceptance gate |
-|---|---|---|
-| v0.1.0 | Concept / inert form study | Original files preserved, source and limitations documented; no physical testing claimed |
-| v0.2 | Bench proof of input and phone orientation | Actual iPhone recognizes a stock wired keyboard; existing game accepts a physical input; landscape motion behavior compared with the phone-only baseline |
-| v0.3 | Input electronics research | Standard USB input recognized on test devices; press/release, reconnect and fallback behavior recorded |
-| v0.4 | Prototype board | Reviewed design and manufacturing package; independent bench validation |
-| v0.5 | Integrated arcade accessory | Verified safe retention using dummy device first, fit and camera clearance, ergonomics and game integration |
-| v1.0 | Community-ready release | Reproducible build, test evidence, assembly guidance, licensing and compliance review |
+| Level | Version | What we're trying | How we'll know we've cleared it |
+|---|---|---|---|
+| 1. Draw the thing | v0.1.0 | A full-size shape you can print | **Done.** The files are out, with their problems written down. We haven't printed or tested it |
+| 2. The daft keyboard test | v0.2 | Firing with a USB-C keyboard while the phone lies flat | **You are here.** An iPhone sees the keyboard, the game fires when you press a key, and aiming flat is compared with aiming the phone on its own |
+| 3. Make it click | v0.3 | A USB button of our own | Test phones see it. We've recorded what happens when you press, let go, unplug and plug back in |
+| 4. Our first circuit board | v0.4 | A prototype board for the trigger | The design has been reviewed, and the board works on a bench |
+| 5. Put it all together | v0.5 | A grip that holds a phone, with a working trigger | It holds a dummy phone safely first. The cameras can see out, it's comfortable and it works with the games |
+| Boss level | v1.0 | One you could build yourself | The instructions work for someone who isn't us, with the test results and a licence and safety check to go with them |
 
-## Immediate questions
+## Things we haven't worked out
 
-- Does the existing iPhone controller work acceptably with the phone held flat?
-- Is a standard wired keyboard input recognized and captured in the current game app?
-- How does a connected accessory affect battery use, reconnection and latency?
-- What phone and case sizes should be supported?
-- What do real users find comfortable?
+- **Aiming.** Does it work well enough with the phone lying flat?
+- **Keeping hold of the phone.** The shape has a place for the phone to sit, but nothing stops it falling out.
+- **Seeing the floor.** With the phone flat, its cameras point down, and they need a clear view.
+- **Staying charged.** The trigger uses the phone's only port.
+- **Fitting your iPhone.** So far it's drawn around one model, without a case. Which others should it fit?
+- **Comfort.** We don't know yet. We haven't held one.
 
-No dates, pricing or shipping commitments. Do not infer validated game support from the roadmap.
+Got an answer to any of these? [Open an issue](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).

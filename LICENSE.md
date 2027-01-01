@@ -1,4 +1,6 @@
-# Licensing scope
+# What you can do with this
+
+The short version: the grip is yours to print, change, share and sell, as long as you credit DeepHuman Studio, link to the licence and say what you changed. Our games and our phone gun technology aren't included. The exact terms are below.
 
 Copyright © 2027 DeepHuman Studio, except where otherwise indicated.
 
@@ -9,8 +11,10 @@ Copyright © 2027 DeepHuman Studio, except where otherwise indicated.
 | Original firmware code in firmware | MIT |
 | Original project documentation, specifications and concept artwork included here | CC BY 4.0 |
 
+There is nothing in `hardware/pcb` or `firmware` yet. Those rows are for when there is.
+
 Licence texts: [CC BY 4.0](LICENSES/CC-BY-4.0.txt), [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt), [MIT](LICENSES/MIT.txt). Where a file carries a separate licence notice, that notice applies; third-party dependencies and source retain their own terms.
 
 This repository contains arcade accessory hardware research, not DeepHuman's proprietary phone tracking, game engine, games, game art, sound or other software. Those remain outside the scope of these licences. DeepHuman's name and logo are not granted as trademarks; use appropriate attribution without suggesting endorsement.
 
-The concept artwork may show illustrative branding; no trademark grant is implied. Files are provided as-is. The v0.1 files were originally published under CC BY 4.0 and their licence is preserved.
+Some concept pictures show a screen from one of our games. The game screen itself is not covered by these licences. The concept artwork may show illustrative branding; no trademark grant is implied. Files are provided as-is. The v0.1 files were originally published under CC BY 4.0 and their licence is preserved.

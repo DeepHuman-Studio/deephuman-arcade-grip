@@ -5,7 +5,7 @@ import hashlib
 import struct
 import numpy as np
 
-release = Path(__file__).resolve().parents[1] / "hardware" / "enclosure" / "v0.1.0"
+release = Path(__file__).resolve().parent
 expected_bounds = {
     "Arcade_Grip_Concept_v0.1.stl": (198.0, 92.0, 132.69),
     "iPhone_17_Pro_Max_Fit_Gauge.stl": (163.4, 78.0, 8.75),

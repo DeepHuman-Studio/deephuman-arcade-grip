@@ -1,14 +1,28 @@
-# DeepHuman Arcade Grip
-## Product concept & prototype specification
+# Arcade Grip: the spec
+
+This is the detailed one: sizes, ideas and what we still have to find out. For the short version, read [the front page](../README.md).
+
 **Version:** 0.1 · **Date:** 1 January 2027 · **Status:** Concept / form-and-fit prototype
 
-## 1. Product vision
+## 0. Known problems
+
+- It hasn't been printed or tested.
+- Nothing holds the phone in, so don't put a real one in it.
+- The camera opening is 66 mm wide. That may be too narrow for the iPhone 17 Pro Max's camera bump, and then the phone wouldn't lie flat.
+- The fit gauge has no camera bump, so it can fit when a real phone doesn't.
+- It's shaped like a gun. Print it in a bright colour, keep it at home and don't carry it in public.
+
+## 1. The idea
 
 Bring the physical experience of an arcade controller to DeepHuman's phone-based games without requiring a dedicated tracking system in the accessory. A player's own phone lies horizontally in a low-profile dock, with its display facing up. A comfortable grip and a large, tactile game input button give the physical form of an arcade controller. The phone remains the computing, sensing and communications device; the existing phone-only experience remains available.
 
 Initial target games: Brinehold, Custard Fair and Drybell. Accessory integration has not yet been implemented or verified in any of them.
 
-## 2. Industrial design
+## 2. How it should look and feel
+
+![The first concept picture, with a made-up screen on the phone](images/concept-first.jpg)
+
+*The first concept picture, with a made-up screen on the phone. The closed underside is changing, because the cameras need to see out.*
 
 - Graphite/teal rounded enclosure; highly visible orange nose and input paddle; clearly identifiable as a game accessory, not a realistic firearm.
 - Flat, landscape phone cradle, screen exposed; open underside camera region to avoid obscuring the phone's optical sensors.
@@ -26,6 +40,7 @@ The concept render is a visual direction, not a CAD drawing. The STL was generat
 | Reference phone body | 163.4 × 78.0 × 8.75 mm |
 | Reference phone mass | 231 g |
 | Phone pocket internal envelope | 165.4 × 80.0 mm, nominal |
+| Camera opening width | 66 mm, not checked against a real camera bump |
 | Clearance | 1.0 mm per side nominal; verify with calibration print |
 | Printed mockup bounding dimensions | 198.0 × 92.0 × 132.69 mm (length × width × height) |
 | Approximate tessellation sampling | 1.15 mm nominal for both meshes |
@@ -58,7 +73,7 @@ The geometry is a closed solid volume, not a hollow production shell. Slicer inf
 
 ## 6. Mesh validation
 
-Both binary STL meshes were generated as single connected components, with zero boundary edges, zero non-manifold edges, zero inconsistent winding edges and zero degenerate triangles in generator validation. See mesh_validation.json. Watertightness is a topology check, not a guarantee of ergonomics, printability, a production-ready part, or safe phone retention.
+Both binary STL meshes were generated as single connected components, with zero boundary edges, zero non-manifold edges, zero inconsistent winding edges and zero degenerate triangles in generator validation. See [mesh_validation.json](../hardware/enclosure/v0.1.0/mesh_validation.json). Watertightness is a topology check, not a guarantee of ergonomics, printability, a production-ready part, or safe phone retention.
 
 ## 7. Development and acceptance plan
 
@@ -70,27 +85,3 @@ Both binary STL meshes were generated as single connected components, with zero 
 | P3 – Game integration | Verify the input in all three games, reconnect behavior, calibration and UI accessibility |
 | P4 – Performance | Record motion-to-screen and button-to-screen latency, frame rates, missed or duplicate inputs and session stability; compare with phone-only baseline |
 | P5 – Product engineering | Design lightweight enclosure, validate materials, retention, reliability and regulatory requirements; review age suitability and consumer instructions |
-
-## 8. Status and website positioning
-
-**Working project name:** DeepHuman Arcade Grip
-
-**Coming soon / in development** — no price, release date, order facility or compatibility certification. The product render should be labeled as a concept. This is an optional hardware concept for the existing DeepHuman phone-light-gun technology, not needed to play the games. Invite interest and feedback rather than take pre-orders.
-
-**Suggested public copy:**
-
-> Your phone. A proper arcade feel.
->
-> We're exploring a physical controller for our phone-based arcade games. Lay your iPhone flat in the grip, with the screen still visible. The idea is a tactile game input connected over USB-C while the phone handles aiming and the connection to Apple TV.
->
-> Designed with Brinehold, Custard Fair and Drybell in mind. The current design is a concept and a printable form study; electronics, fit and game integration still need testing. You won't need one to play our games.
-
-## 9. Prototype package
-
-- Arcade_Grip_Concept_v0.1.stl – printable, inert ergonomic form study.
-- iPhone_17_Pro_Max_Fit_Gauge.stl – simplified nominal dummy phone.
-- arcade-grip-render.jpg – original product visualization, not an STL render.
-- generate_arcade_grip.py – editable procedural mesh source (Python + NumPy).
-- mesh_validation.json – generator validation record.
-- DeepHuman_Arcade_Grip_Spec.md – this document.
-
