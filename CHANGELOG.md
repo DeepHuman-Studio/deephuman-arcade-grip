@@ -2,6 +2,14 @@
 
 Newest first. Old versions stay up, mistakes and all.
 
+## Version 3 preview, 2 January 2027: look, don't print
+
+- We've sculpted a new outside from scratch, because version 2.2 looked boxy.
+- It's bright orange and aqua, with a wide step under the phone for the camera bump.
+- It's pictures only. There are no files yet, and nothing about it has been printed or tested.
+
+[See the pictures](hardware/enclosure/v3-preview/README.md)
+
 ## Version 2.2 (v0.2.2-design-alpha), 2 January 2027: we fixed the finger loop
 
 - The finger loop is attached at the front again. Version 2.1's camera opening had cut through it. The new loop is smaller, so it stays out of the cameras' way.
