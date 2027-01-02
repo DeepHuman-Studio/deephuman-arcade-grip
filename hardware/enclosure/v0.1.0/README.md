@@ -1,6 +1,6 @@
 # Version 0.1
 
-**There's a newer one.** [Version 2.1](../v0.2.1/README.md) comes apart, and is drawn for three sizes of iPhone.
+**There's a newer one.** [Version 2.2](../v0.2.2/README.md) comes apart, and is drawn for three sizes of iPhone.
 
 Released 1 January 2027. A full-size shape to hold and look at. It hasn't been printed or tested.
 

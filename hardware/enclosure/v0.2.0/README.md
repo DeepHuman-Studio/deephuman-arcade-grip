@@ -1,6 +1,6 @@
 # Version 2
 
-**There's a newer one.** [Version 2.1](../v0.2.1/README.md) has a tray each for the iPhone 17, 17 Pro and 17 Pro Max. It uses eight of the parts on this page.
+**There's a newer one.** [Version 2.2](../v0.2.2/README.md) has a tray each for the iPhone 17, 17 Pro and 17 Pro Max. It uses eight of the parts on this page.
 
 Released 1 January 2027, a couple of hours after the first one. Now it comes apart. It hasn't been printed or tested.
 

@@ -4,7 +4,7 @@ We're new at hardware, so there's a good chance you know something we don't. Ple
 
 ## Good ways to help
 
-- Print [version 2.1](hardware/enclosure/v0.2.1/README.md), or just one part of it, and tell us how it went, especially if it went badly.
+- Print [version 2.2](hardware/enclosure/v0.2.2/README.md), or just one part of it, and tell us how it went, especially if it went badly.
 - Measure a real iPhone 17, 17 Pro or 17 Pro Max, camera bump included, and tell us if [our sizes](hardware/enclosure/v0.2.1/README.md#the-sizes-we-used) are right.
 - Tell us how you'd hold the phone in, or get a trigger to behave.
 - Tell us what would make it easier to hold or press, including for people who find most controllers hard to use.

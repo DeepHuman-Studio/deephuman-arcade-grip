@@ -10,19 +10,19 @@ The Arcade Grip is a grip for the iPhone you play our light gun games with. The 
 
 And this is where we actually are:
 
-![Version 2.2 in three sizes, for the iPhone 17, 17 Pro and 17 Pro Max](hardware/enclosure/v0.2.2/views/V2.2_Cradle_Comparison.png)
+![Version 2.2 in three sizes, for the iPhone 17, 17 Pro and 17 Pro Max. Each has an empty phone tray with a camera opening of a different size](hardware/enclosure/v0.2.2/views/V2.2_Cradle_Comparison.png)
 
 *Version 2.2, straight from the 3D files. The trigger doesn't move and nothing holds the phone in. The colours are for show, so print yours brighter.*
 
 It now comes in three sizes, for the iPhone 17, 17 Pro and 17 Pro Max. The body, handle and nose are the same for all three. You only swap the tray the phone sits in. [See version 2.2](hardware/enclosure/v0.2.2/README.md), or [see what's inside it](hardware/enclosure/v0.2.0/README.md).
 
-It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier the same day.
+It started on 1 January as [one orange lump](hardware/enclosure/v0.1.0/README.md).
 
 ## Player 1, start here
 
 | I want to… | Go to |
 |---|---|
-| Get the 3D files | [Version 2.2](hardware/enclosure/v0.2.2/README.md), the newest. [Version 2.1](hardware/enclosure/v0.2.1/README.md), [Version 2](hardware/enclosure/v0.2.0/README.md) and [version 0.1](hardware/enclosure/v0.1.0/README.md) are still here too |
+| Get the 3D files | [Version 2.2](hardware/enclosure/v0.2.2/README.md), the newest. The older ones are still here: [2.1](hardware/enclosure/v0.2.1/README.md), [2](hardware/enclosure/v0.2.0/README.md) and [0.1](hardware/enclosure/v0.1.0/README.md) |
 | Read the story so far, wrong turns included | [The timeline](https://deephuman.studio/fun-projects/arcade-grip#timeline) |
 | See what we're trying next | [The roadmap](ROADMAP.md) |
 | Tell you what you got wrong | [Open an issue](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues), we'd love it |
@@ -38,11 +38,12 @@ It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier th
 - We haven't printed or tested it. A computer has checked the files, and that's all.
 - Nothing keeps the phone in, and nothing locks the parts together.
 - The trigger is a solid piece that doesn't move. The USB-C plug is a dummy, and there are no electronics.
-- V2.2 restores both finger-loop attachments, but physical strength and comfort remain untested.
+- The finger loop is whole again, but it's smaller than it was. We don't know if it's strong or comfortable.
 - The phone sizes come from 3D models, not from real iPhones we've measured.
-- The V2.2 sampled camera openings are clear in all three sizes. Lens-centre samples through a 25° half-angle pass, but wider angles remain obstructed; actual camera FOV and side-button access are untested.
+- The cameras can see straight out now, but the grip still hides the edges of a wide view. We don't know how much that matters in a game.
+- We don't know if you can reach the phone's side buttons.
 - The gaps between the parts are a guess. Yours may come out tight or loose.
-- It doesn't come with a dummy phone. [Here's where to find one](hardware/enclosure/v0.2.1/README.md#you-need-a-dummy-phone).
+- It doesn't come with a dummy phone. [Here's where to find one](hardware/enclosure/v0.2.2/README.md#you-need-a-dummy-phone).
 
 The older ones have their own lists: [version 2.1](hardware/enclosure/v0.2.1/README.md#what-we-know-is-wrong-with-it), [version 2](hardware/enclosure/v0.2.0/README.md#what-we-know-is-wrong-with-it) and [version 0.1](hardware/enclosure/v0.1.0/README.md#what-we-know-is-wrong-with-it).
 
@@ -50,7 +51,7 @@ Found something else? [Add it to the list](https://github.com/DeepHuman-Studio/d
 
 ## A thank you to Satyr
 
-To get the sizes right in version 2.1, we used [Satyr's brilliant iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables.
+To get the phone sizes right, we used [Satyr's brilliant iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables.
 
 Thank you, [Satyr](https://www.printables.com/@Satyr), for making and sharing them. They've saved us a huge amount of work.
 
@@ -65,7 +66,7 @@ It costs nothing, and it gives us the answer: can you aim with the phone lying f
 ## What's in the box
 
 ```text
-hardware/enclosure/v0.2.2/   version 2.2, loop and camera clearance repair
+hardware/enclosure/v0.2.2/   version 2.2, with the finger loop fixed
 hardware/enclosure/v0.2.1/   version 2.1, in three iPhone sizes
 hardware/enclosure/v0.2.0/   version 2, in eleven parts
 hardware/enclosure/v0.1.0/   version 0.1, the first shape
