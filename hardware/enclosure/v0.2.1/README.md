@@ -1,5 +1,7 @@
 # Version 2.1
 
+**Get [version 2.2](../v0.2.2/README.md) instead.** This one has a broken finger loop. If you've already printed the trays and the other parts, you only need the new body.
+
 Released 1 January 2027, about half an hour after version 2. It now comes in three iPhone sizes. It hasn't been printed or tested.
 
 ![The three sizes side by side, with empty phone trays: iPhone 17, iPhone 17 Pro and iPhone 17 Pro Max](views/V2.1_Cradle_Comparison.png)

@@ -16,3 +16,9 @@ hardware/enclosure/v0.2.1/stl/
 hardware/enclosure/v0.2.1/v2-base/
 # Private copies of Satyr's phone models. Never publish these.
 hardware/enclosure/v0.2.1/references/
+
+# V2.2 generated output and private reference files
+hardware/enclosure/v0.2.2/stl/
+hardware/enclosure/v0.2.2/v2-base/
+hardware/enclosure/v0.2.2/references/
+hardware/enclosure/v0.2.2/validation/private_clearance.json
