@@ -37,7 +37,7 @@ The code and check results are also [on their own](https://github.com/DeepHuman-
 
 ### You need a dummy phone
 
-This version doesn't come with one. [Satyr's iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) are the ones we used for the sizes. They're Satyr's work, and their licence doesn't allow commercial use.
+This version doesn't come with one. There's a link to the phone models we measured in [the main README](../../../README.md#what-we-know-is-wrong-with-version-22).
 
 ## What's better than version 2.1
 
@@ -72,7 +72,7 @@ All of this is on screen, using sample points. It doesn't tell you if it'll prin
 
 All twelve parts are in one piece each, with no holes or broken faces. Version 2.1 passed that check too, because a loop that's attached at one end is still one piece. That's how we missed it.
 
-The camera positions are estimates from Satyr's models, not Apple's drawings. Here are [the full camera results](validation/local_clearance_summary.json) and [the fit results](validation/local_fit_summary.json).
+The camera positions are estimates from 3D models of the phones, not Apple's drawings. Here are [the full camera results](validation/local_clearance_summary.json) and [the fit results](validation/local_fit_summary.json).
 
 ## For the tinkerers
 
@@ -91,16 +91,12 @@ The new parts land in `stl/` and the other eight in `v2-base/`. They're saved in
 
 What moved: the front edge of the loop is at X = 122 mm, and was at 134 mm. It slopes back towards the bottom. The camera opening starts at X = 124.5 mm, as before.
 
-To repeat the phone checks, you need your own copies of Satyr's models, with their original file names. Put them in a folder, and run these after the commands above:
+To repeat the phone checks, you need your own copies of the phone models, with their original file names. Put them in a folder, and run these after the commands above:
 
 ```sh
 python3 source/import_phones.py path/to/the/models references
 python3 source/check_v22.py --base-stl v2-base
 python3 source/check_clearance.py --references references --out validation/private_clearance.json
 ```
-
-## Thank you, Satyr
-
-[Satyr](https://www.printables.com/@Satyr) made the [iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) we took our sizes from, and shared them with everyone. Neither the models nor any pictures of them are in this project. They stay under their own licence, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Satyr hasn't endorsed the grip.
 
 Licence for the grip: [CC BY 4.0](../../../LICENSE.md).

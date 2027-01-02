@@ -33,7 +33,7 @@ The code and check results are also [on their own](https://github.com/DeepHuman-
 
 ### You need a dummy phone
 
-This version doesn't come with one. [Satyr's iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) are the ones we used for the sizes. They're Satyr's work, and their licence doesn't allow commercial use.
+This version doesn't come with one. There's a link to the phone models we measured in [the main README](../../../README.md#what-we-know-is-wrong-with-version-22).
 
 ## What's better than version 2
 
@@ -56,7 +56,7 @@ This version doesn't come with one. [Satyr's iPhone 17 models](https://www.print
 
 ## The sizes we used
 
-Measured from Satyr's models, in millimetres. They aren't Apple's figures. If you have one of these phones and a ruler, [tell us if we're wrong](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
+Measured from 3D models of the phones, in millimetres. They aren't Apple's figures. If you have one of these phones and a ruler, [tell us if we're wrong](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
 
 | Phone | Length × width, with buttons | Thickness, about | Thickness with the cameras |
 |---|---:|---:|---:|
@@ -79,15 +79,11 @@ The new parts land in `stl/` and the other eight in `v2-base/`. They're saved in
 
 GitHub built the downloads from this same code and checked them for holes, broken faces and parts running into each other. We also checked the three phone models against the grip on our own computer, at between 375,000 and 514,000 points each, and [none of them hit it](validation/local_fit_summary.json) by more than 0.1 mm. That's all on screen. It doesn't tell you if it'll print well, or if a real phone fits.
 
-To repeat the phone check, you need your own copies of Satyr's models, with their original file names. Put them in a folder, and run these after the commands above:
+To repeat the phone check, you need your own copies of the phone models, with their original file names. Put them in a folder, and run these after the commands above:
 
 ```sh
 python3 source/import_phones.py path/to/the/models references
 python3 source/check_v21.py --base-stl v2-base
 ```
-
-## Thank you, Satyr
-
-[Satyr](https://www.printables.com/@Satyr) made the [iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) we took our sizes from, and shared them with everyone. We turned and moved our own private copies to line them up, and didn't change their size. Neither the models nor any pictures of them are in this project. They stay under their own licence, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Satyr hasn't endorsed the grip.
 
 Licence for the grip: [CC BY 4.0](../../../LICENSE.md).

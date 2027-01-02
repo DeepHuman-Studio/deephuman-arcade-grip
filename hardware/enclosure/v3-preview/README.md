@@ -40,7 +40,3 @@ On screen, 3D models of the iPhone 17, 17 Pro and 17 Pro Max all fit. Their came
 Next we need to turn it into real parts that lock together and hold a phone. [Version 3.2](../v3-2-preview/README.md) is our first look at that. The files will go up when there's something worth printing.
 
 Think it looks great, or daft? [Tell us](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
-
-## Thank you, Satyr
-
-The phone sizes come from [Satyr's iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables. We only used them for measurements. They aren't in this project, and they have [their own licence](../../../LICENSE.md).

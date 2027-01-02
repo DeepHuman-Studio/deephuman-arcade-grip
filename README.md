@@ -58,13 +58,7 @@ The older ones have their own lists: [version 2.1](hardware/enclosure/v0.2.1/REA
 
 Found something else? [Add it to the list](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
 
-## A thank you to Satyr
-
-To get the phone sizes right, we used [Satyr's brilliant iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables.
-
-Thank you, [Satyr](https://www.printables.com/@Satyr), for making and sharing them. They've saved us a huge amount of work.
-
-We only used them to work out sizes and gaps. They aren't in our downloads, and they have their own licence, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), which doesn't allow commercial use.
+The phone sizes come from [Satyr's iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables. Thanks, Satyr.
 
 ## Next level: plug in a keyboard
 

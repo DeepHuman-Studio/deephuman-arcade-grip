@@ -36,7 +36,7 @@ Newest first. Old versions stay up, mistakes and all.
 - There's a phone tray each for the iPhone 17, 17 Pro and 17 Pro Max, with its own camera opening.
 - The body is new, with a longer opening underneath so it suits all three. The other eight parts are the same as version 2's.
 - The trays have dips at the sides for the phone's buttons.
-- The phone sizes come from [Satyr's iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files), not a guess. Thank you, [Satyr](https://www.printables.com/@Satyr). The models aren't in our downloads.
+- The phone sizes come from 3D models of the phones, not a guess.
 - The dummy phone from version 2 isn't included.
 
 **What it can't do:** the same as version 2. The trigger doesn't move, the plug is a dummy, and nothing holds the phone in or locks the parts together. We haven't printed or tested it.
