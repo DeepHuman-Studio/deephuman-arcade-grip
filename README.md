@@ -18,11 +18,20 @@ It now comes in three sizes, for the iPhone 17, 17 Pro and 17 Pro Max. The body,
 
 It started on 1 January as [one orange lump](hardware/enclosure/v0.1.0/README.md).
 
+## Coming next: version 3
+
+![Version 3 preview: an orange and aqua controller with smooth, angled sides, a dark textured grip and a plain block where the phone goes](hardware/enclosure/v3-preview/views/studio.jpg)
+
+*Look, don't print. This is a picture of the new 3D model, and there are no files for it yet.*
+
+Version 2.2 looked boxy next to our concept picture, so we've sculpted a new outside. It still needs turning into real parts. [Have a look at version 3](hardware/enclosure/v3-preview/README.md).
+
 ## Player 1, start here
 
 | I want to… | Go to |
 |---|---|
 | Get the 3D files | [Version 2.2](hardware/enclosure/v0.2.2/README.md), the newest. The older ones are still here: [2.1](hardware/enclosure/v0.2.1/README.md), [2](hardware/enclosure/v0.2.0/README.md) and [0.1](hardware/enclosure/v0.1.0/README.md) |
+| See what's coming | [Version 3](hardware/enclosure/v3-preview/README.md), in pictures only |
 | Read the story so far, wrong turns included | [The timeline](https://deephuman.studio/fun-projects/arcade-grip#timeline) |
 | See what we're trying next | [The roadmap](ROADMAP.md) |
 | Tell you what you got wrong | [Open an issue](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues), we'd love it |
@@ -66,6 +75,7 @@ It costs nothing, and it gives us the answer: can you aim with the phone lying f
 ## What's in the box
 
 ```text
+hardware/enclosure/v3-preview/   pictures of version 3, nothing to print yet
 hardware/enclosure/v0.2.2/   version 2.2, with the finger loop fixed
 hardware/enclosure/v0.2.1/   version 2.1, in three iPhone sizes
 hardware/enclosure/v0.2.0/   version 2, in eleven parts

@@ -15,6 +15,8 @@ We have to clear each level before we start the next. We'll write up the ones we
 
 The shape has its own version numbers, and it's ahead of the levels. [Version 2.2](hardware/enclosure/v0.2.2/README.md) is out, in three iPhone sizes, and we haven't printed or tested it. We're still on level 2, because a better shape can't tell us if you can aim with the phone flat.
 
+A new outside for [version 3](hardware/enclosure/v3-preview/README.md) is under way. It's only pictures so far, so there's nothing to print yet.
+
 ## Things we haven't worked out
 
 - **Aiming.** Does it work well enough with the phone lying flat?
