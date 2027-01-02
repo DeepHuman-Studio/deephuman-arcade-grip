@@ -41,7 +41,3 @@ It lost its sides. A mistake in the export left big gaps down both sides of the 
 - We've only checked it on screen, with plain blocks the size of the phones. Nothing has been printed, and no real phone has been near it.
 
 Got an idea for how the pads could lock? [Tell us](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
-
-## Thank you, Satyr
-
-The phone sizes come from [Satyr's iPhone 17 models](https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files) on Printables. We only used them for measurements. They aren't in this project, and they have [their own licence](../../../LICENSE.md).
