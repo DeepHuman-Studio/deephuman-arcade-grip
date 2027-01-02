@@ -1,0 +1,110 @@
+{
+  "01_lower_chassis_v0.2.2.stl": {
+    "vertices": 373696,
+    "triangles": 747400,
+    "bounds_mm": [
+      191.85,
+      96.0,
+      67.85
+    ],
+    "mins_mm": [
+      -0.0,
+      -48.0,
+      64.0
+    ],
+    "maxs_mm": [
+      191.85,
+      48.0,
+      131.85
+    ],
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "degenerate_triangles": 0,
+    "enclosed_volume_cm3": 243.599,
+    "watertight": true,
+    "grid_mm": 0.78
+  },
+  "02_phone_cradle_17_v0.2.2.stl": {
+    "vertices": 393544,
+    "triangles": 787092,
+    "bounds_mm": [
+      191.39,
+      95.17,
+      15.5
+    ],
+    "mins_mm": [
+      0.46,
+      -47.54,
+      128.5
+    ],
+    "maxs_mm": [
+      191.85,
+      47.63,
+      144.0
+    ],
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "degenerate_triangles": 0,
+    "enclosed_volume_cm3": 110.907,
+    "watertight": true,
+    "grid_mm": 0.64
+  },
+  "02_phone_cradle_17-pro_v0.2.2.stl": {
+    "vertices": 355686,
+    "triangles": 711376,
+    "bounds_mm": [
+      191.39,
+      95.17,
+      15.5
+    ],
+    "mins_mm": [
+      0.46,
+      -47.54,
+      128.5
+    ],
+    "maxs_mm": [
+      191.85,
+      47.63,
+      144.0
+    ],
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "degenerate_triangles": 0,
+    "enclosed_volume_cm3": 98.053,
+    "watertight": true,
+    "grid_mm": 0.64
+  },
+  "02_phone_cradle_17-pro-max_v0.2.2.stl": {
+    "vertices": 349438,
+    "triangles": 698880,
+    "bounds_mm": [
+      191.39,
+      95.17,
+      15.5
+    ],
+    "mins_mm": [
+      0.46,
+      -47.54,
+      128.5
+    ],
+    "maxs_mm": [
+      191.85,
+      47.63,
+      144.0
+    ],
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "degenerate_triangles": 0,
+    "enclosed_volume_cm3": 87.38,
+    "watertight": true,
+    "grid_mm": 0.64
+  }
+}

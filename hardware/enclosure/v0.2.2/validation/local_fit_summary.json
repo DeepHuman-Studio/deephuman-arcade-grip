@@ -1,0 +1,24 @@
+{
+  "method": "Phone STL vertices, centroids and edge midpoints against analytic part fields, threshold -0.10mm; part pairs on 0.35mm grid, both < -0.10mm. Does not verify exact mesh intersections, optical performance, physical retention, material strength, or assembly path.",
+  "scope": "Local V2.2 digital study using separately obtained Satyr reference models; phone mesh sampling is not repeated by public CI. No phone meshes are bundled.",
+  "models": {
+    "17": {
+      "phone_surface_samples": 375256,
+      "phone_parts_checked": 10,
+      "phone_penetration_samples_beyond_0_1mm": 0,
+      "analytic_part_pair_overlap_hits": 0
+    },
+    "17-pro": {
+      "phone_surface_samples": 504924,
+      "phone_parts_checked": 10,
+      "phone_penetration_samples_beyond_0_1mm": 0,
+      "analytic_part_pair_overlap_hits": 0
+    },
+    "17-pro-max": {
+      "phone_surface_samples": 513702,
+      "phone_parts_checked": 10,
+      "phone_penetration_samples_beyond_0_1mm": 0,
+      "analytic_part_pair_overlap_hits": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "method": "Analytic field sample grid, 0.35 mm pitch, both fields below -0.10 mm; no third-party reference surfaces included. Not exact continuous collision or physical fit proof.",
+  "models": {
+    "17": {
+      "pairs_sampled": 14,
+      "hits": []
+    },
+    "17-pro": {
+      "pairs_sampled": 14,
+      "hits": []
+    },
+    "17-pro-max": {
+      "pairs_sampled": 14,
+      "hits": []
+    }
+  }
+}

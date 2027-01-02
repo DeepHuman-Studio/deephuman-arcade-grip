@@ -2,6 +2,17 @@
 
 Newest first. Old versions stay up, mistakes and all.
 
+## Version 2.2 (v0.2.2-design-alpha), 2 January 2027: loop and camera clearance
+
+- The common chassis has a continuous, tapered front finger-loop strut behind the camera opening. The rear join and component interfaces remain in the same locations.
+- The common camera window is now cut through the full chassis height. Sampled V2.1 opening obstructions (9 columns for iPhone 17, 607 for 17 Pro) are gone; all three models pass the sampled aperture and 25° half-angle lens-centre ray checks.
+- All existing cradles and eight reused V2 parts are unchanged. Only the common chassis needs replacing.
+- Added regression checks for the loop, aperture projection and oblique rays, and repeated the private reference-model fit check.
+
+**Limits:** design alpha only; larger ray angles still show obstructions, and actual camera FOV, finger comfort, strength, printing and phone retention remain unverified.
+
+[Get the files and validation](hardware/enclosure/v0.2.2/README.md)
+
 ## Version 2.1 (v0.2.1-design-alpha), 1 January 2027: three iPhone sizes
 
 - There's a phone tray each for the iPhone 17, 17 Pro and 17 Pro Max, with its own camera opening.

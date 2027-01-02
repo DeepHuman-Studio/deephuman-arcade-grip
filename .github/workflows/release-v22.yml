@@ -1,0 +1,56 @@
+name: Build and publish V2.2 clearance repair design alpha
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'hardware/enclosure/v0.2.2/**'
+      - '.github/workflows/release-v22.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arcade-grip-v22-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Check out approved main commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install geometry and image dependencies
+        run: python -m pip install -r hardware/enclosure/v0.2.2/requirements.txt
+      - name: Generate and validate all twelve original enclosure meshes
+        working-directory: hardware/enclosure/v0.2.2
+        run: |
+          python source/build_v22.py
+          python source/build_v2_base.py --out v2-base --part 03 04 05 06 07 08 09 11
+          python source/check_public_assembly.py
+          python source/check_clearance.py
+          c++ -O3 -std=c++17 source/render_stl.cpp -o /tmp/render_arcade_v22
+          python source/render_public.py --renderer /tmp/render_arcade_v22
+          python source/render_loop_section.py
+          python source/package_release.py --dist ../../../dist --license ../../../LICENSES/CC-BY-4.0.txt
+      - name: Publish new immutable design-alpha release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v0.2.2-design-alpha >/dev/null 2>&1; then
+            echo "Release already exists; leaving its published files unchanged."
+            exit 0
+          fi
+          gh release create v0.2.2-design-alpha dist/*.zip \
+            --target "$GITHUB_SHA" --prerelease \
+            --title "V2.2 – Finger-loop and camera clearance repair" \
+            --notes "Revised common chassis with restored front loop attachment and through-height camera opening. iPhone 17, 17 Pro and 17 Pro Max cradles and eight V2 parts unchanged. All sampled openings clear; estimated lens-centre samples through 25 degrees half-angle clear, wider angles still obstructed. Inert unprinted form-and-fit study, no retention or working controls. Do not mount a real phone. Separately licensed Satyr phone reference models are not bundled: https://www.printables.com/model/1411439-iphone-17-lineup-17-17-pro-17-pro-max/files. Previous releases remain unchanged."

@@ -10,11 +10,11 @@ The Arcade Grip is a grip for the iPhone you play our light gun games with. The 
 
 And this is where we actually are:
 
-![Version 2.1 in three sizes, for the iPhone 17, 17 Pro and 17 Pro Max. Each has an empty phone tray with a camera opening of a different size](hardware/enclosure/v0.2.1/views/V2.1_Cradle_Comparison.png)
+![Version 2.2 in three sizes, for the iPhone 17, 17 Pro and 17 Pro Max](hardware/enclosure/v0.2.2/views/V2.2_Cradle_Comparison.png)
 
-*Version 2.1, straight from the 3D files. The trigger doesn't move and nothing holds the phone in. The colours are for show, so print yours brighter.*
+*Version 2.2, straight from the 3D files. The trigger doesn't move and nothing holds the phone in. The colours are for show, so print yours brighter.*
 
-It now comes in three sizes, for the iPhone 17, 17 Pro and 17 Pro Max. The body, handle and nose are the same for all three. You only swap the tray the phone sits in. [See version 2.1](hardware/enclosure/v0.2.1/README.md), or [see what's inside it](hardware/enclosure/v0.2.0/README.md).
+It now comes in three sizes, for the iPhone 17, 17 Pro and 17 Pro Max. The body, handle and nose are the same for all three. You only swap the tray the phone sits in. [See version 2.2](hardware/enclosure/v0.2.2/README.md), or [see what's inside it](hardware/enclosure/v0.2.0/README.md).
 
 It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier the same day.
 
@@ -22,7 +22,7 @@ It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier th
 
 | I want to… | Go to |
 |---|---|
-| Get the 3D files | [Version 2.1](hardware/enclosure/v0.2.1/README.md), the newest. [Version 2](hardware/enclosure/v0.2.0/README.md) and [version 0.1](hardware/enclosure/v0.1.0/README.md) are still here too |
+| Get the 3D files | [Version 2.2](hardware/enclosure/v0.2.2/README.md), the newest. [Version 2.1](hardware/enclosure/v0.2.1/README.md), [Version 2](hardware/enclosure/v0.2.0/README.md) and [version 0.1](hardware/enclosure/v0.1.0/README.md) are still here too |
 | Read the story so far, wrong turns included | [The timeline](https://deephuman.studio/fun-projects/arcade-grip#timeline) |
 | See what we're trying next | [The roadmap](ROADMAP.md) |
 | Tell you what you got wrong | [Open an issue](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues), we'd love it |
@@ -33,18 +33,18 @@ It started as [one orange lump](hardware/enclosure/v0.1.0/README.md), earlier th
 - **Print it in a bright colour.** It's shaped like a gun, and it should look like a toy from across the room.
 - **Keep it at home.** Don't carry it in public, where somebody could take it for a real one.
 
-## What we know is wrong with version 2.1
+## What we know is wrong with version 2.2
 
 - We haven't printed or tested it. A computer has checked the files, and that's all.
 - Nothing keeps the phone in, and nothing locks the parts together.
 - The trigger is a solid piece that doesn't move. The USB-C plug is a dummy, and there are no electronics.
-- The bigger camera opening cut through the front of the finger loop, so it's only attached at the back.
+- V2.2 restores both finger-loop attachments, but physical strength and comfort remain untested.
 - The phone sizes come from 3D models, not from real iPhones we've measured.
-- We don't know if the cameras can see enough through their openings, or if you can reach the phone's side buttons.
+- The V2.2 sampled camera openings are clear in all three sizes. Lens-centre samples through a 25° half-angle pass, but wider angles remain obstructed; actual camera FOV and side-button access are untested.
 - The gaps between the parts are a guess. Yours may come out tight or loose.
 - It doesn't come with a dummy phone. [Here's where to find one](hardware/enclosure/v0.2.1/README.md#you-need-a-dummy-phone).
 
-The older ones have their own lists: [version 2](hardware/enclosure/v0.2.0/README.md#what-we-know-is-wrong-with-it) and [version 0.1](hardware/enclosure/v0.1.0/README.md#what-we-know-is-wrong-with-it).
+The older ones have their own lists: [version 2.1](hardware/enclosure/v0.2.1/README.md#what-we-know-is-wrong-with-it), [version 2](hardware/enclosure/v0.2.0/README.md#what-we-know-is-wrong-with-it) and [version 0.1](hardware/enclosure/v0.1.0/README.md#what-we-know-is-wrong-with-it).
 
 Found something else? [Add it to the list](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
 
@@ -65,6 +65,7 @@ It costs nothing, and it gives us the answer: can you aim with the phone lying f
 ## What's in the box
 
 ```text
+hardware/enclosure/v0.2.2/   version 2.2, loop and camera clearance repair
 hardware/enclosure/v0.2.1/   version 2.1, in three iPhone sizes
 hardware/enclosure/v0.2.0/   version 2, in eleven parts
 hardware/enclosure/v0.1.0/   version 0.1, the first shape
