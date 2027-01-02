@@ -37,7 +37,7 @@ On screen, 3D models of the iPhone 17, 17 Pro and 17 Pro Max all fit. Their came
 
 ![The same model with the phone block taken out, showing the empty space for the phone and the camera hole](views/empty-cradle.jpg)
 
-Next we need to turn it into real parts that lock together and hold a phone. The files will go up when there's something worth printing.
+Next we need to turn it into real parts that lock together and hold a phone. [Version 3.2](../v3-2-preview/README.md) is our first look at that. The files will go up when there's something worth printing.
 
 Think it looks great, or daft? [Tell us](https://github.com/DeepHuman-Studio/deephuman-arcade-grip/issues).
 

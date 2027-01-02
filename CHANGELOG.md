@@ -2,6 +2,16 @@
 
 Newest first. Old versions stay up, mistakes and all.
 
+## Version 3.2 preview, 2 January 2027: look, don't print
+
+- The new shape now comes apart: two body halves, a nose, a grip and a tray for each of the three phones.
+- Four pads swing out to let the phone in, and the plug slides forward 6 mm.
+- There's a path for wires to the plug and the trigger.
+- Version 3.1 lost the sides of its body to an export mistake, so we didn't put it up.
+- It's pictures only. The open pads cut into the body and tray by up to about 1 mm, the fixings are only markers, and nothing has been printed or tested.
+
+[See the pictures](hardware/enclosure/v3-2-preview/README.md)
+
 ## Version 3 preview, 2 January 2027: look, don't print
 
 - We've sculpted a new outside from scratch, because version 2.2 looked boxy.
